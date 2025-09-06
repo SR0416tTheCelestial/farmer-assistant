@@ -1,0 +1,24 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/f63b7_next_dist_fc9d217b._.js",
+      "static/chunks/farmer-assistant_app_favicon_ico_mjs_6807534f._.js",
+      "static/chunks/[root-of-the-server]__67b9e316._.css",
+      "static/chunks/farmer-assistant_app_layout_tsx_f38e22cf._.js",
+      "static/chunks/f63b7_next_dist_client_components_builtin_global-error_2b832184.js",
+      "static/chunks/farmer-assistant_app_components_3060f7c3._.js",
+      "static/chunks/node_modules_recharts_es6_9522b9f1._.js",
+      "static/chunks/_3d9991df._.js",
+      "static/chunks/farmer-assistant_app_page_tsx_2b832184._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_6fa227d2._.js",
+      "static/chunks/f63b7_next_dist_compiled_react-dom_caf36181._.js",
+      "static/chunks/f63b7_next_dist_compiled_next-devtools_index_33e3f128.js",
+      "static/chunks/f63b7_next_dist_compiled_6e417d33._.js",
+      "static/chunks/f63b7_next_dist_client_7c838632._.js",
+      "static/chunks/f63b7_next_dist_55cbd7d0._.js",
+      "static/chunks/f63b7_@swc_helpers_cjs_86247e1f._.js",
+      "static/chunks/farmer-assistant_a0ff3932._.js",
+      "static/chunks/turbopack-farmer-assistant_dc58c870._.js"
+    ]
+  }
+}
